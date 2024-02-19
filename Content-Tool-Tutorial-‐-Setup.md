@@ -13,4 +13,4 @@ Start a new Unity project, using the "3D Core" template
 ![image](https://github.com/FlansMods/FlansModReloaded/assets/854347/f574aa63-5352-4348-8588-80ba0f7f0e63)
 
 # Content Tool Installation
-Download the latest flans_content_tool.unitypackage [from GitHub](https://github.com/FlansMods/ContentTool/releases)
+Download the latest flans_content_tool.unitypackage [from GitHub](https://github.com/FlansMods/ContentTool/releases/latest)
