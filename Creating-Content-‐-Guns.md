@@ -17,7 +17,13 @@ An InputHandler has the following elements:
 * `inputType`: Which input triggers this handler?
 * `nodes`: A JSON array of the InputHandlerNode objects that tell us what to do with the input. These are evaluated from top to bottom in order.
 ### InputHandlerNode
-* `actionGroupToTrigger`: Which action group?
+* `actionGroupToTrigger`: The key of the ActionGroup you want to trigger
+* `modalCheck`: If this is non-empty, the Gun will check if it is in this mode. Otherwise, this node will be skipped.
+* `canTriggerWhileReloading`: Do reloads block this? It is somewhat special case because reloads are complicated multi-actions.
+* `deferToAttachment`: If true, this node represents us passing the input to the specified attachment. If the attachment is not present, or does not do anything with this input, this node will be skipped.
+* `attachmentType`: The attachment type, only used if `deferToAttachment` is set.
+* `attachmentIndex`: The attachment index, only used if `deferToAttachment` is set. If you have two attachment slots of one type, this differentiates them.
+* `andContinueEvaluating`: If this node does something with the input, should we check the further nodes anyway? If this node was skipped, we proceed anyway.
 ```
     "inputHandlers": [
         {
