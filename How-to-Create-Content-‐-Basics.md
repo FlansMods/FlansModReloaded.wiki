@@ -17,6 +17,33 @@ Any Definition that may have an item associated with it will have one of these s
             "flansmod:gun",
             "flansvendersgame:hm_craftable"
         ]
+    }
+```
+
+### Paintjobs
+Some types are paintable. If so, they will have the option to setup different paintjobs here. This is a JSON object, containing a JSON array.
+* `textureName`: The key to lookup for the item icon and/or 3D model skin. These can be setup in the TurboRig (Link: TODO)
+* `paintBucketsRequired`: An optional way of setting a cost for painting in survival. The base mod adds Rainbow Paintcans to loot tables, which are the requirement for this cost.
+* `entitlementKey`: Not yet functional, but may be used to allow pack creators to set up Patreon exclusives.
+```
+    "paints": {
+        "paintjobs": [
+            {
+                "textureName": "hm_14_olive",
+                "paintBucketsRequired": 1,
+                "entitlementKey": ""
+            },
+            {
+                "textureName": "hm_14_wood",
+                "paintBucketsRequired": 1,
+                "entitlementKey": ""
+            },
+            {
+                "textureName": "hm_14_racing",
+                "paintBucketsRequired": 1,
+                "entitlementKey": ""
+            }
+        ]
     },
 ```
 
