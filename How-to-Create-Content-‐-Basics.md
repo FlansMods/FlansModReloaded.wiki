@@ -7,9 +7,9 @@ Definitions go in the folder `resources/data/<your_content_pack_modid>/<content_
 
 ## Shared Elements
 ### ItemSettings
-Any Definition that may have an item associated with it will have one of these somewhere in its Definition.\
-* `maxStackSize`: How many items of this type can go in a stack? Some types, like guns or vehicles are limited to 1 no matter what.\
-* `tags`: An array of tag IDs. Note: This does not actually apply the tags in-game. If you are using the Content Tool to export your pack, this tag array will be used to construct the tag .jsons for Minecraft to read. (See: Page TODO)\
+Any Definition that may have an item associated with it will have one of these somewhere in its Definition.
+* `maxStackSize`: How many items of this type can go in a stack? Some types, like guns or vehicles are limited to 1 no matter what.
+* `tags`: An array of tag IDs. Note: This does not actually apply the tags in-game. If you are using the Content Tool to export your pack, this tag array will be used to construct the tag .jsons for Minecraft to read. (See: Page TODO)
 ```
     "itemSettings": {
         "maxStackSize": 1,
