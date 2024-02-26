@@ -4,14 +4,37 @@ As with all FM:R content, the files are written in Json
 See [Vender's Game Gun Definitions](https://github.com/FlansMods/FlansModReloaded/tree/1.20/src/main/resources/data/flansvendersgame/guns) for some practical examples.
 
 ## Item Settings
-`maxStackSize`: The maximum count you can stack this item to. (Should always be 1 for a gun.)
+See [Shared Elements](https://github.com/FlansMods/FlansModReloaded/wiki/How-to-Create-Content-%E2%80%90-Basics#itemsettings)\
+Note that Guns can only stack to 1.
+
+## Paints
+See [Paints](https://github.com/FlansMods/FlansModReloaded/wiki/How-to-Create-Content-%E2%80%90-Basics#paintjobs)
+
+## Input Handlers
 ```
-    "itemSettings": {
-        "maxStackSize": 1,
-        "tags": [
-            "flansmod:gun",
-            "flansvendersgame:hm_craftable"
-        ]
-    },
+    "inputHandlers": [
+        {
+            "inputType": "Fire1",
+            "nodes": [
+                {
+                    "actionGroupToTrigger": "primary_fire",
+                    "modalCheck": "",
+                    "canTriggerWhileReloading": false,
+                    "deferToAttachment": false,
+                    "attachmentType": "Generic",
+                    "attachmentIndex": 0,
+                    "andContinueEvaluating": false
+                },
+                {
+                    "actionGroupToTrigger": "reload_primary_start",
+                    "modalCheck": "",
+                    "canTriggerWhileReloading": false,
+                    "deferToAttachment": false,
+                    "attachmentType": "Generic",
+                    "attachmentIndex": 0,
+                    "andContinueEvaluating": false
+                }
+            ]
+        }
 ```
 
