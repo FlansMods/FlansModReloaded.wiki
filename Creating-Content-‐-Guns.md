@@ -30,25 +30,30 @@ An InputHandler has the following elements:
             "inputType": "Fire1",
             "nodes": [
                 {
-                    "actionGroupToTrigger": "primary_fire",
-                    "modalCheck": "",
                     "canTriggerWhileReloading": false,
-                    "deferToAttachment": false,
-                    "attachmentType": "Generic",
+                    "deferToAttachment": true,
+                    "attachmentType": "Barrel",
                     "attachmentIndex": 0,
-                    "andContinueEvaluating": false
+                },
+                {
+                    "actionGroupToTrigger": "safety_click_sound",
+                    "modalCheck": "safety:On",
+                    "canTriggerWhileReloading": false
+                },
+                {
+                    "actionGroupToTrigger": "primary_fire",
+                    "canTriggerWhileReloading": false
                 },
                 {
                     "actionGroupToTrigger": "reload_primary_start",
-                    "modalCheck": "",
-                    "canTriggerWhileReloading": false,
-                    "deferToAttachment": false,
-                    "attachmentType": "Generic",
-                    "attachmentIndex": 0,
-                    "andContinueEvaluating": false
+                    "canTriggerWhileReloading": false
                 }
             ]
         }
     ]
 ```
-
+Worked Example: In the above example JSON, we are responding to the player pressing "Fire1", generally assigned to left mouse.
+1. If we have a barrel attachment (index 0 if multiple barrel attachments) AND it has a "Fire1" handler, run that handler. If it exits, we EXIT.
+2. Then we check if the gun has its "safety" mode set to "On", and if so, we trigger an action group keyed as "safety_click_sound" and EXIT.
+3. Then we try to fire the gun (the "primary_fire" action group might tell us it couldn't start, if we have no bullets loaded for example) and EXIT.
+4. Then we try to start a reload. _Note: We only get here if all the previous nodes didn't run._
