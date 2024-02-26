@@ -53,7 +53,12 @@ The core of any Gun (or Gun-like tool) is its ActionGroups. Each group contains 
      ]
 ```
 ### ActionDefinitions
-
+Each of these represents one Action in a group. For example, an ActionGroup might contain a Shoot action, a PlaySound action and a DropItem action.
+* `actionType`: The type of Action to create. One of the following:
+  * `Shoot`: The most complex action, it tries to consume one bullet from a magazine, then creates a hitscan or projectile entity and synchronises to the server. See Magazines (TODO) and Reloads (TODO).
+  * `PlaySound`: Plays one or more sounds at the Shooter's location.
+  * `Animation`: Plays an animation on the Gun if it has an animation set applied and that animation set contains the specified animation.
+  * `AimDownSights`: Holds the Gun up to the Shooter's eye-line.
 
 
 ## Input Handlers
