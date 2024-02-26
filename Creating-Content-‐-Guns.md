@@ -59,7 +59,20 @@ Each of these represents one Action in a group. For example, an ActionGroup migh
   * `PlaySound`: Plays one or more sounds at the Shooter's location.
   * `Animation`: Plays an animation on the Gun if it has an animation set applied and that animation set contains the specified animation.
   * `AimDownSights`: Holds the Gun up to the Shooter's eye-line.
-
+  * `Scope`: Same as AimDownSights, with an additional scope texture over the whole screen.
+  * `CookGrenade`: Triggers another ActionGroup when it finishes, reducing that Group's fuse time, if relevant.
+  * `Drop`: Creates an Item entity [TODO: Doc]
+  * `Raycast`: Calculates what is on the Shooter's trajectory. Does nothing alone, should be paired with a Trigger.
+  * `Melee`, `Shield`, `Pickaxe`, `Axe`, `Shovel`, `Hoe`, `Till`, `Strip`, `Shear`, `Flatten`: Vanilla actions, these are handled slightly differently.
+  * `AttachEffect`: Coming soon, should be used to create muzzle flash and other temporary meshes or effects
+  * `Laser`: While active, a laser is rendered from the Gun.
+  * `SwitchMode`: Sets the selected value of one of the Gun's modes, such as "gadget:On" or "angled_sight:45"
+* `duration`: Relevant for some Actions (e.g. Animation), defines how long the Action should be active.
+* `sounds`: A JSON array of SoundDefinitions, used for PlaySound Actions.
+* `itemStack`: A Minecraft formatted item with optional tags, some Actions will use this field.
+* `modifiers`: A JSON array of ModifierDefinitions. See TODO
+* `scopeOverlay`: The ID of a texture to render when looking down the scope. 
+* `anim`: The animation sequence name to play, only used by Animation Action.
 
 ## Input Handlers
 InputHandlers are the way in which a Gun turns player inputs into actions that the gun should perform. A handler should take a player input, such as "Fire1" (key mapping is handled for you) and give a list of potential actions to perform. This allows the handler to specify how attachment actions get included in the calculation (if at all) and to define things like "pressing Fire1 while empty will automatically initiate a reload".\
