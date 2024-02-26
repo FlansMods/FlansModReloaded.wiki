@@ -37,14 +37,9 @@ Some types are paintable. If so, they will have the option to setup different pa
                 "textureName": "hm_14_wood",
                 "paintBucketsRequired": 1,
                 "entitlementKey": ""
-            },
-            {
-                "textureName": "hm_14_racing",
-                "paintBucketsRequired": 1,
-                "entitlementKey": ""
             }
         ]
-    },
+    }
 ```
 
 
