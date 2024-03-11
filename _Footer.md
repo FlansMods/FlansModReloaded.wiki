@@ -1,3 +1,5 @@
+## Flan's Mod: Reloaded Wiki - Quick Links
+
 ### For Server Admins
 [Mod Config](https://github.com/FlansMods/FlansModReloaded/wiki/Mod-Config)
 
