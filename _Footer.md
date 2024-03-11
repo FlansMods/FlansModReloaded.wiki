@@ -1,0 +1,3 @@
+| Guide for Players | Guide for Server Admins | Content Tool Quick-Start | Content Tool Cheat Sheet |
+|-------------------|-------------------------|--------------------------|--------------------------|
+|                   | [Mod Config](https://github.com/FlansMods/FlansModReloaded/wiki/Mod-Config)              | [Setup](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Setup)                    | [Modifiers](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Modifiers)                |
