@@ -1,10 +1,9 @@
 ## Flan's Mod: Reloaded Wiki - Quick Links
 
 ### For Players - Content Pack Links (Opens on curseforge.com)
-[![Flan's Mod: Reloaded][1]](https://www.curseforge.com/minecraft/mc-mods/flans-mod-reloaded)
-[![Vender's Game][2]](https://www.curseforge.com/minecraft/mc-mods/venders-game-a-flans-mod-content-pack)
-[![Basic Parts Pack][3]](https://www.curseforge.com/minecraft/mc-mods/basic-parts-a-flans-mod-content-pack)
-[![Create: Love & War][4]](https://www.curseforge.com/minecraft/mc-mods/create-love-war)
+|[Flan's Mod: Reloaded](https://www.curseforge.com/minecraft/mc-mods/flans-mod-reloaded)|[Vender's Game](https://www.curseforge.com/minecraft/mc-mods/venders-game-a-flans-mod-content-pack)|[Basic Parts Pack](https://www.curseforge.com/minecraft/mc-mods/basic-parts-a-flans-mod-content-pack)|[Create: Love & War](https://www.curseforge.com/minecraft/mc-mods/create-love-war)|
+|-|-|-|-|
+|[![Flan's Mod: Reloaded][1]](https://www.curseforge.com/minecraft/mc-mods/flans-mod-reloaded)|[![Vender's Game][2]](https://www.curseforge.com/minecraft/mc-mods/venders-game-a-flans-mod-content-pack)|[![Basic Parts Pack][3]](https://www.curseforge.com/minecraft/mc-mods/basic-parts-a-flans-mod-content-pack)|[![Create: Love & War][4]](https://www.curseforge.com/minecraft/mc-mods/create-love-war)|
 
 ### For Server Admins
 [Mod Config](https://github.com/FlansMods/FlansModReloaded/wiki/Mod-Config)
