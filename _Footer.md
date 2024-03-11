@@ -1,5 +1,8 @@
 ## Flan's Mod: Reloaded Wiki - Quick Links
 
+### For Players
+![Flan's Mod: Reloaded](https://media.forgecdn.net/avatars/913/444/638369578892706823.png)(https://www.curseforge.com/minecraft/mc-mods/flans-mod-reloaded)
+
 ### For Server Admins
 [Mod Config](https://github.com/FlansMods/FlansModReloaded/wiki/Mod-Config)
 
