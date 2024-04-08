@@ -18,4 +18,4 @@ From here, you can change all the variables for this definition.\
 Some things will be strings, some numbers, and some arrays, where you can add any number of child objects.\
 For help with the Unity inspector, you can check out [Explore the Unity Editor](https://learn.unity.com/tutorial/explore-the-unity-editor-1#).
 
-_At present, default Definitions have NO data in them, this means that guns won't fire and vehicles won't do anything. Templates and wizards are coming soon_
+_At present, default Definitions have NO data in them, this means that guns won't fire and vehicles won't do anything. Templates and wizards are coming soon. As a workaround, you can get a copy of another pack and duplicate assets from there with Ctrl+D._
