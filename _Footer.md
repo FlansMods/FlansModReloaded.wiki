@@ -6,8 +6,8 @@
 [Mod Config](https://github.com/FlansMods/FlansModReloaded/wiki/Mod-Config)
 
 ### For Content Creators
-[Setup](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Setup) | 
-[Modifiers](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Modifiers) | 
+**Basics** - [Setup](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Setup) | [New Pack]() | [New Definition]()\
+**Definitions** - [Modifiers](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Modifiers) | 
 [Guns](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Guns)
 
 [1]: https://github.com/FlansMods/FlansModReloaded/assets/854347/0e93b9a2-e279-4fe2-a21f-1f1b62666d03
