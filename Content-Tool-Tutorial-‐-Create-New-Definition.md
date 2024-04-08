@@ -23,9 +23,13 @@ _At present, default Definitions have NO data in them, this means that guns won'
 # Definition Specifics
 | Type              | Guide                   |
 |-------------------|-------------------------|
-| Gun | [Creating Content - Guns](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Guns)|
-| Bullet | [Creating Content - Bullets](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Bullets)|
-| Magazine | [Creating Content - Magazines](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Magazines)|
-| Attachment | [Creating Content - Attachments](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Attachments)|
+| Attachments | [Creating Content - Attachments](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Attachments)|
+| Bullets | [Creating Content - Bullets](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Bullets)|
+| Guns | [Creating Content - Guns](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Guns)|
+| Magazines | [Creating Content - Magazines](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Magazines)|
+| Materials | [Creating Content - Materials](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Materials)|
+| NPCs | [Creating Content - NPCs](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-NPCs)|
+| Parts | [Creating Content - Parts](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Parts)|
+| Traits | [Creating Content - Traits](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Traits)|
 
 
