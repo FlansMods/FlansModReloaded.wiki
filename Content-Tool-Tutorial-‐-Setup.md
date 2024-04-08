@@ -22,9 +22,7 @@ Find the "Project" view and navigate to **"Assets/Scenes"**, then open **"Conten
 Also, at the top of the screen, you can click on "Flan's Mod" and then "Toolbox". This will open the Toolbox panel, which will be used in a lot of the following steps.
 
 # Next Steps
-There are two main paths to go down now.\
-You can bulk import an old 1.12.2 or earlier pack that you made (or have permission to update).\
-[Bulk Import](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-From-1.12.2---Earlier-Bulk-Import)\
-Or you can create new content directly in the Tool, which will require a bit of Unity knowledge to get started.\
-[Create New](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Create-a-New-Pack)
+There are two main paths to go down now.
+- [Bulk Import](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-From-1.12.2---Earlier-Bulk-Import) an old 1.12.2 or earlier pack that you made (or have permission to update)
+- [Create New](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Create-a-New-Pack) content directly in the Tool, which will require a bit of Unity knowledge to get started
 
