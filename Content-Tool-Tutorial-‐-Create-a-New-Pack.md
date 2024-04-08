@@ -13,6 +13,6 @@ Inside that folder, right-click and select "Create -> Flan's Mod -> Content Pack
 It **must have the same name** as the folder.
 
 # Next Steps
-[Add some Definitions](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Create-New-Definition)\
-Create some Models\
-[Create some Recipes](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Recipes)
+- [Add some Definitions](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Create-New-Definition)
+- Create some Models
+- [Create some Recipes](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Recipes)
