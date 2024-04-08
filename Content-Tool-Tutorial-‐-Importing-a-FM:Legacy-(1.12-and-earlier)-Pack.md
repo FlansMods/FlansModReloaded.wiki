@@ -21,7 +21,8 @@ The first option is to import an entire 1.12 (or earlier) pack and have the tool
 Each pack has 3 main buttons
 - Refresh: This calculates how many assets are in the source pack, and how many assets it will create when imported.
 - Import (No Overwrite): This imports any new assets, but will not overwrite any assets you already imported.
-- Import (Overwrite): This imports all assets in the pack, overwriting anything already imported.\
+- Import (Overwrite): This imports all assets in the pack, overwriting anything already imported.
+
 ![image](https://github.com/FlansMods/FlansModReloaded/assets/854347/e5e0062c-9c0a-42d1-a462-38416fe51ae0)
 To avoid a lot of lag in the Import tab, lots of data is left uncalculated until you click on the refresh button for each pack or subset of that pack.\
 Also, when clicking any button that starts a long chain of operations, like a full pack import, a progress bar will be displayed.\
