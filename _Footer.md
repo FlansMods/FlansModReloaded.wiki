@@ -7,8 +7,8 @@
 
 ### For Content Creators
 **Basics** - [Setup](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Setup) | [New Pack]() | [New Definition]()\
-**Definitions** - [Modifiers](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Modifiers) | 
-[Guns](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Guns)
+**Definitions** - [Attachments](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Attachments) | [Bullets](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Bullets) | [Guns](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Guns) | [Magazines](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Magazines) | [Materials](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Materials) | [NPCs](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-NPCs) | [Parts](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Parts) | [Traits](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Traits)\
+**Appendix** - [Modifiers](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Modifiers) | [Recipes](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Recipes)
 
 [1]: https://github.com/FlansMods/FlansModReloaded/assets/854347/0e93b9a2-e279-4fe2-a21f-1f1b62666d03
 [2]: https://github.com/FlansMods/FlansModReloaded/assets/854347/89081c62-affc-4022-973e-81a08ecea684
