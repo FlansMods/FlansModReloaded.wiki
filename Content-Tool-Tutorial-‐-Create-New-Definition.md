@@ -2,7 +2,7 @@
 - Setup the Unity project [here](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Setup).
 - Create a Content Pack [here](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Create-a-New-Pack).
 
-# The Unity Way
+# Create a Unity .asset
 Open your Unity Project.\
 Open the Project window (Ctrl+5).\
 Navigate to "Assets\Content Packs\{your pack id}\".\
@@ -11,3 +11,11 @@ Right-click in the folder and select "Create -> Flans Mod -> GunDefinition" or w
 ![image](https://github.com/FlansMods/FlansModReloaded/assets/854347/6e429695-25e1-4790-a1b5-32037cd04980)\
 Name the gun, using [Minecraft ID naming conventions](https://fabricmc.net/wiki/tutorial:terms#mod_id).
 
+# Edit the Definition
+Left-click on your new {definition_id}.asset you made.\
+This should open the Inspector window in Unity.\
+From here, you can change all the variables for this definition.\
+Some things will be strings, some numbers, and some arrays, where you can add any number of child objects.\
+For help with the Unity inspector, you can check out [Explore the Unity Editor](https://learn.unity.com/tutorial/explore-the-unity-editor-1#).
+
+_At present, default Definitions have NO data in them, this means that guns won't fire and vehicles won't do anything. Templates and wizards are coming soon_
