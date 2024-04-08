@@ -19,3 +19,12 @@ Some things will be strings, some numbers, and some arrays, where you can add an
 For help with the Unity inspector, you can check out [Explore the Unity Editor](https://learn.unity.com/tutorial/explore-the-unity-editor-1#).
 
 _At present, default Definitions have NO data in them, this means that guns won't fire and vehicles won't do anything. Templates and wizards are coming soon. As a workaround, you can get a copy of another pack and duplicate assets from there with Ctrl+D._
+
+# Definition Specifics
+| Type              | Guide                   |
+|-------------------|-------------------------|
+|                   | [Creating Content - Guns](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Guns)|
+|                   |                         |
+|                   |                         |
+
+
