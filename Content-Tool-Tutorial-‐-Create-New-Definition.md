@@ -25,6 +25,7 @@ _At present, default Definitions have NO data in them, this means that guns won'
 |-------------------|-------------------------|
 | Gun | [Creating Content - Guns](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Guns)|
 | Bullet | [Creating Content - Bullets](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Bullets)|
-|                   |                         |
+| Magazine | [Creating Content - Magazines](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Magazines)|
+| Attachment | [Creating Content - Attachments](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Attachments)|
 
 
