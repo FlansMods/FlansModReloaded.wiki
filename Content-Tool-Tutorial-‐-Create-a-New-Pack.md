@@ -9,5 +9,10 @@ Navigate to "Assets\Content Packs\" (you might need to create this folder the fi
 Picking a pack name: You must follow [Minecraft Mod ID naming conventions](https://fabricmc.net/wiki/tutorial:terms#mod_id).\
 Create a folder with the name of your pack.\
 Inside that folder, right-click and select "Create -> Flan's Mod -> Content Pack".\
-![image](https://github.com/FlansMods/FlansModReloaded/assets/854347/cec5e7a2-2d50-42d3-af32-5e7d4d457f03).\
+![image](https://github.com/FlansMods/FlansModReloaded/assets/854347/cec5e7a2-2d50-42d3-af32-5e7d4d457f03)\
 It **must have the same name** as the folder.
+
+# Next Steps
+[Add some Definitions](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Create-New-Definition)\
+Create some Models\
+[Create some Recipes](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Recipes)
