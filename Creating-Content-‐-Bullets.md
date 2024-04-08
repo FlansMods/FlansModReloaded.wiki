@@ -58,4 +58,5 @@ Breakdown coming soon, this is an example file:
     "projectiles": [],
     "triggers": [],
     "actionGroups": []
-}```
+}
+```
