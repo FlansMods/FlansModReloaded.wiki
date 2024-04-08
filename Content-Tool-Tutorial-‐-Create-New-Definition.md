@@ -1,6 +1,6 @@
 # Requirements
-- Setup the Unity project [here](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Setup).
-- Create a Content Pack [here](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Create-a-New-Pack).
+- Content Tool Tutorial - [Setup](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Setup).
+- Content Tool Tutorial - [Create a New Pack](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Create-a-New-Pack).
 
 # Create a Unity .asset
 Open your Unity Project.\
