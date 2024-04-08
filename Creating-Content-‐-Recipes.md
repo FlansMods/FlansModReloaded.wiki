@@ -2,6 +2,7 @@
 
 Recipes in Flan's Mod: Reloaded use .json files, with the same format as Minecraft. There is no mirror Definition .asset in the Unity editor, you simply write the JSON either way, whether you are working in Unity or directly in JSON.
 
+# Recipe Types
 ## Recipe Type - Gun Fabrication
 For now, an example .json:
 ```
