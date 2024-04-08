@@ -23,8 +23,8 @@ _At present, default Definitions have NO data in them, this means that guns won'
 # Definition Specifics
 | Type              | Guide                   |
 |-------------------|-------------------------|
-|                   | [Creating Content - Guns](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Guns)|
-|                   |                         |
+| Gun | [Creating Content - Guns](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Guns)|
+| Bullet | [Creating Content - Bullets](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Bullets)|
 |                   |                         |
 
 
