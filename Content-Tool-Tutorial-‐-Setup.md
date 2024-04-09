@@ -13,10 +13,11 @@ Start a new Unity project, using the "3D Core" template
 ![image](https://github.com/FlansMods/FlansModReloaded/assets/854347/f574aa63-5352-4348-8588-80ba0f7f0e63)
 
 # Content Tool Installation
-Download the latest flans_content_tool.unitypackage [from GitHub](https://github.com/FlansMods/ContentTool/releases/latest)\
+Download the latest `com.flansmod.contenttool-x.y.z.tgz` [from GitHub](https://github.com/FlansMods/ContentTool/releases/latest)\
 Open your new Unity project.\
-Run the flans_content_tool.unitypackage. It should (at least on Windows) be possible to double click it and have it import into the currently open Unity project.\
-In the Import window, click Import (everything in the package should be imported)\
+Click on "Window -> Package Manager" in the top toolbar.\
+In the Package Manager, click the small **+** in the top left corner and select "Add package from tarball..."\.
+Navigate to the .tgz file you downloaded earlier and select it.\
 _If you have your Unity set to manual refresh, press Ctrl+R now. If you don't know whether you did, it doesn't hurt to press Ctrl+R anyway_\
 Find the "Project" view and navigate to **"Assets/Scenes"**, then open **"ContentToolScene"**.\
 Also, at the top of the screen, you can click on "Flan's Mod" and then "Toolbox". This will open the Toolbox panel, which will be used in a lot of the following steps.
