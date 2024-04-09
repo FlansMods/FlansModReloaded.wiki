@@ -43,7 +43,8 @@ See [Modifiers](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-
 
 ## Adding Gun-like behaviours to the parent
 Using some of the overrides in an Attachment, you can add actions or handle inputs in your attachments.\
-When running in game, these are referred to by an extended path, such as `barrel/0/ads`
+When running in game, these are referred to by an extended path, such as `barrel/0/ads`.\
+_Note: These action groups are not functional unless the gun provides an InputHandler that checks attachments._
 - `actionOverrides`: Acts like an [ActionGroup](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Guns#action-groups)
 - `reloadOverrides`: Acts like a [Reload](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Guns#reloads)
 - `handlerOverrides`: Acts like a [InputHandler](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Guns#input-handlers)
