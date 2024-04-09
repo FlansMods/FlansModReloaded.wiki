@@ -116,6 +116,24 @@ An InputHandler has the following elements:
         }
     ]
 ```
+## Reloads
+A "Reload" is a set of 4 actions that use the built-in reloading logic in Flan's Mod.\
+Depending on the Magazine, Bullet and Gun setup, `start`, `eject`, `loadOne` and `end` will trigger a varying number of times each.
+```
+    "reloads": [
+        {
+            "key": "primary_fire",
+            "manualReloadAllowed": true,
+            "autoReloadWhenEmpty": true,
+            "startActionKey": "reload_primary_start",
+            "ejectActionKey": "reload_primary_eject",
+            "loadOneActionKey": "reload_primary_load_one",
+            "endActionKey": "reload_primary_end"
+        }
+    ],
+```
+
+
 **Worked Example**: In the above example JSON, we are responding to the player pressing "Fire1", generally assigned to left mouse.
 1. If we have a barrel attachment (index 0 if multiple barrel attachments) AND it has a "Fire1" handler, run that handler. If it exits, we EXIT.
 2. Then we check if the gun has its "safety" mode set to "On", and if so, we trigger an action group keyed as "safety_click_sound" and EXIT.
