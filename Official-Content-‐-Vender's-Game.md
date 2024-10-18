@@ -1,0 +1,62 @@
+# Crafting Workbenches
+| Icon | Workbench Name |
+| --- | --- |
+| ![hm_bench](https://github.com/user-attachments/assets/51382375-df12-47ac-9553-98a290e8770d) | HitMarket Foldable Workstation | 
+| ![phantek_bench](https://github.com/user-attachments/assets/45d5c55d-c9e9-4aad-9747-1533349bd431) | PhanTek Fabrikator |
+| ![fc_bench](https://github.com/user-attachments/assets/43b2f64c-5d45-44ae-8215-b7e59616bb46) | Flint & Cobbleson's Handcrafting Station |
+
+<details>
+
+<summary>Click to show Recipes</summary>
+
+![hm_recipe](https://github.com/user-attachments/assets/955cd636-1f32-43a7-937b-daf84b7be186)
+![phantek_recipe](https://github.com/user-attachments/assets/b39271c2-4c9e-48c1-94d5-69180dc36cd5)
+![fc_recipe](https://github.com/user-attachments/assets/466433e5-bf67-4dc2-b37e-477e75f06f7f)
+
+</details>
+
+
+# Weapon List
+
+## HitMarket
+| Icon | Gun Name | Type |
+| --- | --- | --- |
+| ![hm_9](https://github.com/user-attachments/assets/a82f0298-5cbb-45f3-afc6-dc9b07abf7a4) | HitMarket 9 | Pistol |
+| ![hm_14](https://github.com/user-attachments/assets/b95f2b3e-f0d8-4aac-a8e9-6cba99df4a8b) | HitMarket 14 | Rifle |
+| ![hm_16](https://github.com/user-attachments/assets/0ecc6f6b-7698-4357-8714-5b588674c896) | HitMarket 16 | Assault Rifle |
+| ![hm_21](https://github.com/user-attachments/assets/f6a6e32e-aa25-407e-af31-31b6d027dfa5) | HitMarket 21 | Sniper |
+| ![hm_1200](https://github.com/user-attachments/assets/e14ec7fa-2ccc-4806-ae45-aa2355b7a471) | HitMarket 1200 | Shotgun |
+| ![hm_combine](https://github.com/user-attachments/assets/a6e02fc6-d25d-413d-a91d-34a087fe7d2e) | HitMarket Combine | Assault Rifle |
+| ![hm_krank](https://github.com/user-attachments/assets/94a39583-4935-46a3-9dfb-93984876bd54) | HitMarket Krank | Light Machine Gun |
+| ![hm_pocket](https://github.com/user-attachments/assets/851be959-f97e-41b3-86eb-3536b71e69c0) | HitMarket Pocket | Sub Machine Gun |
+
+## PhanTek Industries
+| Icon | Gun Name | Type |
+| --- | --- | --- |
+| ![phantek_90](https://github.com/user-attachments/assets/d69245f4-dae4-444d-b181-1a0bdb3e9ba7) | PhanTek 90 | Sub Machine Gun |
+| ![phantek_auto_12](https://github.com/user-attachments/assets/c13b0e1a-b21a-4d7b-ae55-fa39cb70d41a) | PhanTek Auto-12 | Shotgun |
+| ![phantek_battlemage](https://github.com/user-attachments/assets/18b7ecff-69d8-4bf2-9338-dde5c6ab00a2) | PhanTek Battlemage | Sub Machine Gun |
+| ![phantek_eye](https://github.com/user-attachments/assets/289e81f8-d0fa-42ab-bab3-f3a45a66a552) | PhanTek Eye | Sniper |
+| ![phantek_fury](https://github.com/user-attachments/assets/d0ff243a-2018-4fd9-be0f-c0d317462fd4) | PhanTek Fury | Light Machine Gun |
+| ![phantek_lock](https://github.com/user-attachments/assets/10a42b58-bb40-4b3f-866a-5883a02c42f2) | PhanTek Lock | Pistol |
+| ![phantek_mamba](https://github.com/user-attachments/assets/1b97954a-0f47-4b4b-ae10-5bd12f4efce6) | PhanTek Mamba | Light Machine Gun |
+| ![phantek_seeker](https://github.com/user-attachments/assets/18d6a9cd-546f-4429-9b28-56102816c5c6) | PhanTek Seeker | Rocket Launcher |
+
+## Flint & Cobbleson's
+| Icon | Gun Name | Type |
+| --- | --- | --- |
+| ![fc_49](https://github.com/user-attachments/assets/ebb99752-799f-4acb-8c74-85c634e8c1ac) | F&C 49 | Rifle |
+| ![fc_56](https://github.com/user-attachments/assets/344fef0d-e145-4f34-afa9-47bd48f941d6) | F&C 56 | Rifle |
+| ![fc_700](https://github.com/user-attachments/assets/6cf9f9cd-101e-44a0-9993-3d54046b9345) | F&C 700 | Sniper |
+| ![fc_870](https://github.com/user-attachments/assets/95e3df67-4724-4a1d-b726-54aab08f3cfd) | F&C 870 | Shotgun |
+| ![fc_blowpipe](https://github.com/user-attachments/assets/ca2395ba-ab9c-431e-8633-0d56f7cc376c) | F&C Blowpipe | Rocket Launcher |
+| ![fc_far](https://github.com/user-attachments/assets/9ca6775d-5fdd-4f0d-b7d7-d56b958ca839) | F&C FAR | Rifle |
+| ![fc_hawk](https://github.com/user-attachments/assets/4367f9dd-4383-47a1-90a7-206d70e8e601) | F&C Hawk | Pistol |
+| ![fc_puncher](https://github.com/user-attachments/assets/c4b28eb5-c5b3-4371-a39c-48c4747f6b2e) | F&C Puncher | Grenade Launcher |
+
+
+
+
+
+
+
