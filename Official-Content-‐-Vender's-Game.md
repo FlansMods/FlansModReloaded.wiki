@@ -19,7 +19,7 @@
 # Weapon List
 
 ## HitMarket
-| Icon | Gun Name | Type | Bullet Category | Barrel | Upper | Lower | Stock | Grip |
+| Icon | Gun Name | Type | Ammo | Barrel | Upper | Lower | Stock | Grip |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ![hm_9](https://github.com/user-attachments/assets/a82f0298-5cbb-45f3-afc6-dc9b07abf7a4) | HitMarket 9 | Pistol | ![ammo_pistol] | ![metal_1_barrel] ![composite_1_barrel] | ![metal_1_upper] ![composite_1_upper] | ![metal_1_lower] ![composite_1_lower] | N/A | N/A |
 | ![hm_14](https://github.com/user-attachments/assets/b95f2b3e-f0d8-4aac-a8e9-6cba99df4a8b) | HitMarket 14 | Rifle | ![ammo_rifle] | ![metal_1_barrel] ![composite_1_barrel] | ![metal_1_upper] ![composite_1_upper] | ![metal_1_lower] ![composite_1_lower] | ![wood_1_stock] ![composite_1_stock] | ![wood_1_grip] ![composite_1_grip] |
@@ -31,7 +31,7 @@
 | ![hm_pocket](https://github.com/user-attachments/assets/851be959-f97e-41b3-86eb-3536b71e69c0) | HitMarket Pocket | Sub Machine Gun | ![ammo_pistol] | ![metal_1_barrel] ![composite_1_barrel] | ![metal_1_upper] ![composite_1_upper] | ![metal_1_lower] ![composite_1_lower] | N/A | N/A |
 
 ## PhanTek Industries
-| Icon | Gun Name | Type | Bullet Category | Barrel | Upper | Lower | Stock | Grip | Extra |
+| Icon | Gun Name | Type | Ammo | Barrel | Upper | Lower | Stock | Grip | Extra |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ![phantek_90](https://github.com/user-attachments/assets/d69245f4-dae4-444d-b181-1a0bdb3e9ba7) | PhanTek 90 | Sub Machine Gun | ![ammo_pistol] | N/A | ![metal_2_upper] ![composite_2_upper] | ![metal_2_lower] ![composite_2_lower] | ![metal_2_stock] ![composite_2_stock] | N/A | N/A |
 | ![phantek_auto_12](https://github.com/user-attachments/assets/c13b0e1a-b21a-4d7b-ae55-fa39cb70d41a) | PhanTek Auto-12 | Shotgun | ![ammo_shotgun] | ![metal_2_barrel] ![composite_2_barrel] | ![metal_2_upper] ![composite_2_upper] | ![metal_2_lower] ![composite_2_lower] | ![wood_2_stock] ![composite_2_stock] | ![metal_2_stock] ![wood_2_grip] ![composite_2_grip] | N/A |
