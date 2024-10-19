@@ -31,16 +31,16 @@
 | ![hm_pocket](https://github.com/user-attachments/assets/851be959-f97e-41b3-86eb-3536b71e69c0) | HitMarket Pocket | Sub Machine Gun | ![ammo_pistol] | ![metal_1_barrel] ![composite_1_barrel] | ![metal_1_upper] ![composite_1_upper] | ![metal_1_lower] ![composite_1_lower] | N/A | N/A |
 
 ## PhanTek Industries
-| Icon | Gun Name | Type |
-| --- | --- | --- |
-| ![phantek_90](https://github.com/user-attachments/assets/d69245f4-dae4-444d-b181-1a0bdb3e9ba7) | PhanTek 90 | Sub Machine Gun |
-| ![phantek_auto_12](https://github.com/user-attachments/assets/c13b0e1a-b21a-4d7b-ae55-fa39cb70d41a) | PhanTek Auto-12 | Shotgun |
-| ![phantek_battlemage](https://github.com/user-attachments/assets/18b7ecff-69d8-4bf2-9338-dde5c6ab00a2) | PhanTek Battlemage | Sub Machine Gun |
-| ![phantek_eye](https://github.com/user-attachments/assets/289e81f8-d0fa-42ab-bab3-f3a45a66a552) | PhanTek Eye | Sniper |
-| ![phantek_fury](https://github.com/user-attachments/assets/d0ff243a-2018-4fd9-be0f-c0d317462fd4) | PhanTek Fury | Light Machine Gun |
-| ![phantek_lock](https://github.com/user-attachments/assets/10a42b58-bb40-4b3f-866a-5883a02c42f2) | PhanTek Lock | Pistol |
-| ![phantek_mamba](https://github.com/user-attachments/assets/1b97954a-0f47-4b4b-ae10-5bd12f4efce6) | PhanTek Mamba | Light Machine Gun |
-| ![phantek_seeker](https://github.com/user-attachments/assets/18d6a9cd-546f-4429-9b28-56102816c5c6) | PhanTek Seeker | Rocket Launcher |
+| Icon | Gun Name | Type | Bullet Category | Barrel | Upper | Lower | Stock | Grip |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ![phantek_90](https://github.com/user-attachments/assets/d69245f4-dae4-444d-b181-1a0bdb3e9ba7) | PhanTek 90 | Sub Machine Gun | ![ammo_pistol] | N/A | ![metal_2_upper] ![composite_2_upper] | ![metal_2_lower] ![composite_2_lower] | ![metal_2_stock] ![composite_2_stock] | N/A |
+| ![phantek_auto_12](https://github.com/user-attachments/assets/c13b0e1a-b21a-4d7b-ae55-fa39cb70d41a) | PhanTek Auto-12 | Shotgun | ![ammo_shotgun] | ![metal_2_barrel] ![composite_2_barrel] | ![metal_2_upper] ![composite_2_upper] | ![metal_2_lower] ![composite_2_lower] | ![wood_2_stock] ![composite_2_stock] | ![wood_2_grip] ![composite_2_grip] |
+| ![phantek_battlemage](https://github.com/user-attachments/assets/18b7ecff-69d8-4bf2-9338-dde5c6ab00a2) | PhanTek Battlemage | Sub Machine Gun | ![ammo_rifle] | ![metal_2_barrel] ![composite_2_barrel] | ![metal_2_upper] ![composite_2_upper] | ![metal_2_lower] ![composite_2_lower] | ![wood_2_stock] ![composite_2_stock] | ![wood_2_grip] ![composite_2_grip] |
+| ![phantek_eye](https://github.com/user-attachments/assets/289e81f8-d0fa-42ab-bab3-f3a45a66a552) | PhanTek Eye | Sniper | ![ammo_rifle] | ![metal_2_barrel] ![composite_2_barrel] | ![metal_2_upper] ![composite_2_upper] | ![metal_2_lower] ![composite_2_lower] | ![wood_2_stock] ![composite_2_stock] | ![wood_2_grip] ![composite_2_grip] |
+| ![phantek_fury](https://github.com/user-attachments/assets/d0ff243a-2018-4fd9-be0f-c0d317462fd4) | PhanTek Fury | Light Machine Gun | ![ammo_rifle] | ![metal_2_barrel] ![composite_2_barrel] | ![metal_2_upper] ![composite_2_upper] | ![metal_2_lower] ![composite_2_lower] | ![wood_2_stock] ![composite_2_stock] | ![wood_2_grip] ![composite_2_grip] |
+| ![phantek_lock](https://github.com/user-attachments/assets/10a42b58-bb40-4b3f-866a-5883a02c42f2) | PhanTek Lock | Pistol | ![ammo_rifle] | ![metal_2_barrel] ![composite_2_barrel] | ![metal_2_upper] ![composite_2_upper] | ![metal_2_lower] ![composite_2_lower] | ![wood_2_stock] ![composite_2_stock] | ![wood_2_grip] ![composite_2_grip] |
+| ![phantek_mamba](https://github.com/user-attachments/assets/1b97954a-0f47-4b4b-ae10-5bd12f4efce6) | PhanTek Mamba | Light Machine Gun | ![ammo_rifle] | ![metal_2_barrel] ![composite_2_barrel] | ![metal_2_upper] ![composite_2_upper] | ![metal_2_lower] ![composite_2_lower] | ![wood_2_stock] ![composite_2_stock] | ![wood_2_grip] ![composite_2_grip] |
+| ![phantek_seeker](https://github.com/user-attachments/assets/18d6a9cd-546f-4429-9b28-56102816c5c6) | PhanTek Seeker | Rocket Launcher | ![ammo_rifle] | ![metal_2_barrel] ![composite_2_barrel] | ![metal_2_upper] ![composite_2_upper] | ![metal_2_lower] ![composite_2_lower] | ![wood_2_stock] ![composite_2_stock] | ![wood_2_grip] ![composite_2_grip] |
 
 ## Flint & Cobbleson's
 | Icon | Gun Name | Type |
@@ -74,4 +74,16 @@
 [composite_1_barrel]: https://github.com/user-attachments/assets/6210dd1e-95e3-487a-abd7-5962f625aa91
 [composite_1_grip]: https://github.com/user-attachments/assets/b6463e3f-d5c2-4cc7-9b21-a0e460a6b27c
 [composite_1_lower]: https://github.com/user-attachments/assets/f65fbc56-dcfb-46e3-9b28-dffafa25a750
+[composite_2_lower]: https://github.com/user-attachments/assets/46cdd231-eda9-4b3b-b27a-7a295870fd7a
+[composite_2_stock]: https://github.com/user-attachments/assets/a91e6db5-a044-4ddf-8535-bff0c5261958
+[composite_2_upper]: https://github.com/user-attachments/assets/88ed579d-a63d-4523-9913-576dc1e81b64
+[metal_2_barrel]: https://github.com/user-attachments/assets/297927be-93d3-4a6a-bd37-2be0d61449d9
+[metal_2_grip]: https://github.com/user-attachments/assets/2e69180b-2b16-4682-8f4c-83e3661086e5
+[metal_2_lower]: https://github.com/user-attachments/assets/8c2dd910-728f-4129-b8a2-d558cb55a0e8
+[metal_2_stock]: https://github.com/user-attachments/assets/23df339c-4c05-4d97-9d40-215652745bef
+[metal_2_upper]: https://github.com/user-attachments/assets/6165d981-d2f3-4c4b-bcd6-6ad8123789cc
+[wood_2_grip]: https://github.com/user-attachments/assets/682425e6-7aad-47fd-b1a6-fc1801c71b08
+[wood_2_stock]: https://github.com/user-attachments/assets/41e185c9-54d5-4b69-a337-61514a19fdc7
+[composite_2_barrel]: https://github.com/user-attachments/assets/b83f35f3-0e40-4cf9-9d83-e556d22fcc25
+[composite_2_grip]: https://github.com/user-attachments/assets/4d58ca55-af9b-4fd4-baf3-f8a0617784a9
 
