@@ -42,16 +42,15 @@
 | ![phantek_mamba](https://github.com/user-attachments/assets/1b97954a-0f47-4b4b-ae10-5bd12f4efce6) | PhanTek Mamba | Light Machine Gun | ![ammo_rifle] | ![metal_2_barrel] ![composite_2_barrel] | ![metal_2_upper] ![composite_2_upper] | ![metal_2_lower] ![composite_2_lower] | N/A | N/A | ![circuit_2] |
 
 ## Flint & Cobbleson's
-| Icon | Gun Name | Type |
-| --- | --- | --- |
-| ![fc_49](https://github.com/user-attachments/assets/ebb99752-799f-4acb-8c74-85c634e8c1ac) | F&C 49 | Rifle |
-| ![fc_56](https://github.com/user-attachments/assets/344fef0d-e145-4f34-afa9-47bd48f941d6) | F&C 56 | Rifle |
-| ![fc_700](https://github.com/user-attachments/assets/6cf9f9cd-101e-44a0-9993-3d54046b9345) | F&C 700 | Sniper |
-| ![fc_870](https://github.com/user-attachments/assets/95e3df67-4724-4a1d-b726-54aab08f3cfd) | F&C 870 | Shotgun |
-| ![fc_blowpipe](https://github.com/user-attachments/assets/ca2395ba-ab9c-431e-8633-0d56f7cc376c) | F&C Blowpipe | Rocket Launcher |
-| ![fc_far](https://github.com/user-attachments/assets/9ca6775d-5fdd-4f0d-b7d7-d56b958ca839) | F&C FAR | Rifle |
-| ![fc_hawk](https://github.com/user-attachments/assets/4367f9dd-4383-47a1-90a7-206d70e8e601) | F&C Hawk | Pistol |
-| ![fc_puncher](https://github.com/user-attachments/assets/c4b28eb5-c5b3-4371-a39c-48c4747f6b2e) | F&C Puncher | Grenade Launcher |
+| Icon | Gun Name | Type | Ammo | Barrel | Upper | Lower | Stock | Grip |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ![fc_49](https://github.com/user-attachments/assets/ebb99752-799f-4acb-8c74-85c634e8c1ac) | F&C 49 | Rifle | ![ammo_rifle] | ![metal_3_barrel] ![composite_3_barrel] | ![metal_3_upper] ![composite_3_upper] | ![metal_3_lower] ![composite_3_lower] | ![wood_3_stock] | ![wood_3_grip] |
+| ![fc_56](https://github.com/user-attachments/assets/344fef0d-e145-4f34-afa9-47bd48f941d6) | F&C 56 | Rifle | ![ammo_rifle] | ![metal_3_barrel] ![composite_3_barrel] | ![metal_3_upper] ![composite_3_upper] | ![metal_3_lower] ![composite_3_lower] | ![wood_3_stock] | ![wood_3_grip] |
+| ![fc_700](https://github.com/user-attachments/assets/6cf9f9cd-101e-44a0-9993-3d54046b9345) | F&C 700 | Sniper | ![ammo_rifle] | ![metal_3_barrel] ![composite_3_barrel] | ![metal_3_upper] ![composite_3_upper] | ![metal_3_lower] ![composite_3_lower] | ![wood_3_stock] ![composite_3_stock] | N/A |
+| ![fc_870](https://github.com/user-attachments/assets/95e3df67-4724-4a1d-b726-54aab08f3cfd) | F&C 870 | Shotgun | ![ammo_shotgun] | ![metal_3_barrel] ![composite_3_barrel] | ![metal_3_upper] ![composite_3_upper] | ![metal_3_lower] ![composite_3_lower] | ![wood_3_stock] ![composite_3_stock] | ![wood_3_grip] ![composite_3_grip] |
+| ![fc_far](https://github.com/user-attachments/assets/9ca6775d-5fdd-4f0d-b7d7-d56b958ca839) | F&C FAR | Rifle | ![ammo_rifle] | ![metal_3_barrel] ![composite_3_barrel] | ![metal_3_upper] ![composite_3_upper] | ![metal_3_lower] ![composite_3_lower] | ![wood_3_stock] | ![wood_3_grip] |
+| ![fc_hawk](https://github.com/user-attachments/assets/4367f9dd-4383-47a1-90a7-206d70e8e601) | F&C Hawk | Pistol | ![ammo_pistol] | ![metal_3_barrel] ![composite_3_barrel] | ![metal_3_upper] ![composite_3_upper] | ![metal_3_lower] ![composite_3_lower] | N/A | ![wood_3_grip] |
+| ![fc_puncher](https://github.com/user-attachments/assets/c4b28eb5-c5b3-4371-a39c-48c4747f6b2e) | F&C Puncher | Grenade Launcher | ![ammo_grenade] | ![metal_3_barrel] ![composite_3_barrel] | ![metal_3_upper] ![composite_3_upper] | ![metal_3_lower] ![composite_3_lower] | ![wood_3_stock] ![composite_3_stock] | N/A |
 
 [ammo_rifle]: https://github.com/user-attachments/assets/2114f764-d87d-432c-91cb-9bc1c482257f
 [ammo_shotgun]: https://github.com/user-attachments/assets/71102475-1f1e-422f-b598-7ff3bcef044a
@@ -86,4 +85,16 @@
 [composite_2_barrel]: https://github.com/user-attachments/assets/b83f35f3-0e40-4cf9-9d83-e556d22fcc25
 [composite_2_grip]: https://github.com/user-attachments/assets/4d58ca55-af9b-4fd4-baf3-f8a0617784a9
 [circuit_2]: https://github.com/user-attachments/assets/e47ba0d5-7a9d-4a6d-8282-dd501f528a7b
+[composite_3_grip]: https://github.com/user-attachments/assets/efcb773e-d915-4872-9e67-2effd89344b1
+[composite_3_lower]: https://github.com/user-attachments/assets/22d45b75-cd3e-4cf1-b58c-e1bc35c7a9c0
+[composite_3_stock]: https://github.com/user-attachments/assets/c62b7d0b-72a9-471b-8eec-df160b00eabc
+[composite_3_upper]: https://github.com/user-attachments/assets/a121f8d9-aeda-4ce4-bb5e-ac2cb9d16433
+[metal_3_barrel]: https://github.com/user-attachments/assets/99871f5b-730d-4d4a-bd90-b61f622d76c6
+[metal_3_grip]: https://github.com/user-attachments/assets/31a3c31d-18fd-4a7b-b4c4-e0b7263120ff
+[metal_3_lower]: https://github.com/user-attachments/assets/788cf296-0870-4cbb-b4d3-298356761723
+[metal_3_stock]: https://github.com/user-attachments/assets/077a8930-c7a4-4089-9d51-692a7781fde0
+[metal_3_upper]: https://github.com/user-attachments/assets/3ee62b27-4d3b-484b-bccb-86df9f3f572e
+[wood_3_grip]: https://github.com/user-attachments/assets/13fba0ff-822f-45c2-867f-fe2b13a3df0b
+[wood_3_stock]: https://github.com/user-attachments/assets/821d21f8-87a8-4389-9167-cd0836e62406
+[composite_3_barrel]: https://github.com/user-attachments/assets/8aaa10f7-7357-45ae-8606-9a50fb19fe49
 
