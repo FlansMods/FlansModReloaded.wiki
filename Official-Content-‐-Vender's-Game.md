@@ -19,16 +19,16 @@
 # Weapon List
 
 ## HitMarket
-| Icon | Gun Name | Type |
-| --- | --- | --- |
-| ![hm_9](https://github.com/user-attachments/assets/a82f0298-5cbb-45f3-afc6-dc9b07abf7a4) | HitMarket 9 | Pistol |
-| ![hm_14](https://github.com/user-attachments/assets/b95f2b3e-f0d8-4aac-a8e9-6cba99df4a8b) | HitMarket 14 | Rifle |
-| ![hm_16](https://github.com/user-attachments/assets/0ecc6f6b-7698-4357-8714-5b588674c896) | HitMarket 16 | Assault Rifle |
-| ![hm_21](https://github.com/user-attachments/assets/f6a6e32e-aa25-407e-af31-31b6d027dfa5) | HitMarket 21 | Sniper |
-| ![hm_1200](https://github.com/user-attachments/assets/e14ec7fa-2ccc-4806-ae45-aa2355b7a471) | HitMarket 1200 | Shotgun |
-| ![hm_combine](https://github.com/user-attachments/assets/a6e02fc6-d25d-413d-a91d-34a087fe7d2e) | HitMarket Combine | Assault Rifle |
-| ![hm_krank](https://github.com/user-attachments/assets/94a39583-4935-46a3-9dfb-93984876bd54) | HitMarket Krank | Light Machine Gun |
-| ![hm_pocket](https://github.com/user-attachments/assets/851be959-f97e-41b3-86eb-3536b71e69c0) | HitMarket Pocket | Sub Machine Gun |
+| Icon | Gun Name | Type | Bullet Category | Barrel | Upper | Lower | Stock | Grip |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ![hm_9](https://github.com/user-attachments/assets/a82f0298-5cbb-45f3-afc6-dc9b07abf7a4) | HitMarket 9 | Pistol | - | ![metal_1_barrel] ![composite_1_barrel] | ![metal_1_upper] ![composite_1_upper] | ![metal_1_lower] ![composite_1_lower] | N/A | N/A |
+| ![hm_14](https://github.com/user-attachments/assets/b95f2b3e-f0d8-4aac-a8e9-6cba99df4a8b) | HitMarket 14 | Rifle | - | ![metal_1_barrel] ![composite_1_barrel] | ![metal_1_upper] ![composite_1_upper] | ![metal_1_lower] ![composite_1_lower] | ![wood_1_stock] ![composite_1_stock] | ![wood_1_grip] ![composite_1_grip] |
+| ![hm_16](https://github.com/user-attachments/assets/0ecc6f6b-7698-4357-8714-5b588674c896) | HitMarket 16 | Assault Rifle | - | ![metal_1_barrel] ![composite_1_barrel] | ![metal_1_upper] ![composite_1_upper] | ![metal_1_lower] ![composite_1_lower] | ![wood_1_stock] ![composite_1_stock] | ![wood_1_grip] ![composite_1_grip] |
+| ![hm_21](https://github.com/user-attachments/assets/f6a6e32e-aa25-407e-af31-31b6d027dfa5) | HitMarket 21 | Sniper | - | ![metal_1_barrel] ![composite_1_barrel] | ![metal_1_upper] ![composite_1_upper] | ![metal_1_lower] ![composite_1_lower] | ![wood_1_stock] ![composite_1_stock] | ![wood_1_grip] ![composite_1_grip] |
+| ![hm_1200](https://github.com/user-attachments/assets/e14ec7fa-2ccc-4806-ae45-aa2355b7a471) | HitMarket 1200 | Shotgun | - | ![metal_1_barrel] ![composite_1_barrel] | ![metal_1_upper] ![composite_1_upper] | ![metal_1_lower] ![composite_1_lower] | ![wood_1_stock] ![composite_1_stock] | ![wood_1_grip] ![composite_1_grip] |
+| ![hm_combine](https://github.com/user-attachments/assets/a6e02fc6-d25d-413d-a91d-34a087fe7d2e) | HitMarket Combine | Assault Rifle | - | ![metal_1_barrel] ![composite_1_barrel] | ![metal_1_upper] ![composite_1_upper] | ![metal_1_lower] ![composite_1_lower] | ![metal_1_stock] ![wood_1_stock] ![composite_1_stock] | ![metal_1_grip] ![wood_1_grip] ![composite_1_grip] |
+| ![hm_krank](https://github.com/user-attachments/assets/94a39583-4935-46a3-9dfb-93984876bd54) | HitMarket Krank | Light Machine Gun | - | ![metal_1_barrel] ![composite_1_barrel] | ![metal_1_upper] ![composite_1_upper] | ![metal_1_lower] ![composite_1_lower] | ![wood_1_stock] ![composite_1_stock] | ![wood_1_grip] ![composite_1_grip] |
+| ![hm_pocket](https://github.com/user-attachments/assets/851be959-f97e-41b3-86eb-3536b71e69c0) | HitMarket Pocket | Sub Machine Gun | - | ![metal_1_barrel] ![composite_1_barrel] | ![metal_1_upper] ![composite_1_upper] | ![metal_1_lower] ![composite_1_lower] | N/A | N/A |
 
 ## PhanTek Industries
 | Icon | Gun Name | Type |
@@ -55,4 +55,16 @@
 | ![fc_puncher](https://github.com/user-attachments/assets/c4b28eb5-c5b3-4371-a39c-48c4747f6b2e) | F&C Puncher | Grenade Launcher |
 
 
+[composite_1_stock]: https://github.com/user-attachments/assets/65a6c350-ecf9-448b-8772-7cc745cca1b4
+[composite_1_upper]: https://github.com/user-attachments/assets/4c7f5d49-3f5a-4110-a73c-e1410efa45cc
+[metal_1_barrel]: https://github.com/user-attachments/assets/305cb164-30e9-425f-a1b2-3bd5d05273c9
+[metal_1_grip]: https://github.com/user-attachments/assets/c22d0121-5f9d-402d-bfb6-4fedfbe48ac6
+[metal_1_lower]: https://github.com/user-attachments/assets/20fe435c-e405-45b5-b90e-33dccd7e143f
+[metal_1_stock]: https://github.com/user-attachments/assets/1e7ca363-8e5c-4e02-936e-21fa60354dcd
+[metal_1_upper]: https://github.com/user-attachments/assets/a1256e3a-bfa5-4aa3-bba4-c97fee1bee26
+[wood_1_grip]: https://github.com/user-attachments/assets/890a225d-d05a-47df-a94f-f650bffaad1d
+[wood_1_stock]: https://github.com/user-attachments/assets/a7364315-a70a-47be-bac4-c35313a2ed5e
+[composite_1_barrel]: https://github.com/user-attachments/assets/6210dd1e-95e3-487a-abd7-5962f625aa91
+[composite_1_grip]: https://github.com/user-attachments/assets/b6463e3f-d5c2-4cc7-9b21-a0e460a6b27c
+[composite_1_lower]: https://github.com/user-attachments/assets/f65fbc56-dcfb-46e3-9b28-dffafa25a750
 
