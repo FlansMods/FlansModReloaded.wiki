@@ -1,9 +1,13 @@
-### Useful Links For Content Creators
+## Useful Links for Players
+[Getting Started with Flan's Mod: Reloaded](https://github.com/FlansMods/FlansModReloaded/wiki/Getting-Started-with-Flan's-Mod:-Reloaded)\
+[Vender's Game Content](https://github.com/FlansMods/FlansModReloaded/wiki/Official-Content-%E2%80%90-Vender's-Game)
+
+## Useful Links For Content Creators
 **Basics** - [Setup](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Setup) | **[Import 1.12.2](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-From-1.12.2---Earlier-Bulk-Import)** | **[New Pack](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Create-a-New-Pack)** | [New Definition](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Create-New-Definition)\
 **Definitions** - [Attachments](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Attachments) | [Bullets](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Bullets) | [Guns](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Guns) | [Magazines](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Magazines) | [Materials](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Materials) | [NPCs](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-NPCs) | [Parts](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Parts) | [Traits](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Traits)\
 **Appendix** - [Modifiers](https://github.com/FlansMods/FlansModReloaded/wiki/Content-Tool-Tutorial-%E2%80%90-Modifiers) | [Recipes](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Recipes)
 
-### Useful Links For Server Admins
+## Useful Links For Server Admins
 [Mod Config](https://github.com/FlansMods/FlansModReloaded/wiki/Mod-Config)
 
 |[Flan's Mod: Reloaded](https://www.curseforge.com/minecraft/mc-mods/flans-mod-reloaded)|[Vender's Game](https://www.curseforge.com/minecraft/mc-mods/venders-game-a-flans-mod-content-pack)|[Basic Parts Pack](https://www.curseforge.com/minecraft/mc-mods/basic-parts-a-flans-mod-content-pack)|[Create: Love & War](https://www.curseforge.com/minecraft/mc-mods/create-love-war)|
