@@ -1,6 +1,6 @@
 Guns perform **Actions**, as specified in their .json definition
 
-_Note:_ "Doing something" with a gun has two stages; first the Action (such as Raycast) and then the Effect (such as DamageEntity). If you want to do something different when a bullet hits something, you should instead look at Effects and use it with the "flansmod:shoot" Action
+_Note:_ "Doing something" with a gun has two stages; first the Action (such as Raycast) and then the Effect (such as DamageEntity). If you want to do something different when a bullet hits something, you should instead look at [Effects](https://github.com/FlansMods/FlansModReloaded/wiki/Extending-FM:-New-EffectTypes) and use it with the "flansmod:shoot" Action
 
 
 You can add new **Actions**, as follows:
