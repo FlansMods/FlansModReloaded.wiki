@@ -24,6 +24,10 @@
 > [Traits](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Traits)\
 > [Workbenches](https://github.com/FlansMods/FlansModReloaded/wiki/Creating-Content-%E2%80%90-Workbenches)
 
+# Extending Flan's Mod
+> [Actions](https://github.com/FlansMods/FlansModReloaded/wiki/Extending-FM:-New-ActionTypes)\
+> [Effects](https://github.com/FlansMods/FlansModReloaded/wiki/Extending-FM:-New-EffectTypes)
+
 # For Server Owners
 > [Mod Config](https://github.com/FlansMods/FlansModReloaded/wiki/Mod-Config)
 
