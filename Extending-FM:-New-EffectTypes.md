@@ -1,6 +1,6 @@
 Guns perform **Actions**, as specified in their .json definition, and these **Actions** trigger **Effects**
 
-_Note:_ "Doing something" with a gun has two stages; first the Action (such as Raycast) and then the Effect (such as DamageEntity).
+_Note:_ "Doing something" with a gun has two stages; first the [Action](https://github.com/FlansMods/FlansModReloaded/wiki/Extending-FM:-New-ActionTypes) (such as Raycast) and then the Effect (such as DamageEntity).
 
 
 You can add new **Effects**, as follows:
