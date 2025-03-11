@@ -5,9 +5,9 @@ _Note:_ "Doing something" with a gun has two stages; first the [Action](https://
 
 You can add new **Effects**, as follows:
 
-Create a class extending IAbilityEffect, such as ExampleEffect.java
+Create a class extending IEffect, such as ExampleEffect.java
 ```
-public class ExampleEffect implements IAbilityEffect
+public class ExampleEffect implements IEffect
 {
         public ExampleEffect (@Nonnull AbilityEffectDefinition def)
 	{
@@ -23,12 +23,12 @@ public class ExampleEffect implements IAbilityEffect
 
 Create a DeferredRegister in your mod for EffectTypes, similar to how you would create a DeferredRegister for Blocks or Items
 ```
-    public static final DeferredRegister<AbilityEffectType<?>> EFFECT_TYPES = DeferredRegister.create(FlansRegistries.ABILITY_EFFECT_TYPES, "examplemod");
+    public static final DeferredRegister<EffectType<?>> EFFECT_TYPES = DeferredRegister.create(FlansRegistries.EFFECT_TYPES, "examplemod");
 ```
 
-Register a new AbilityEffectType (this is the object that tells Flan's Mod how to create one of your ExampleEffect instances when the effect is triggered by a gun)
+Register a new EffectType (this is the object that tells Flan's Mod how to create one of your ExampleEffect instances when the effect is triggered by a gun)
 ```
-	public static final RegistryObject<AbilityEffectType<?>> EFFECT_TYPE_EXAMPLE = EFFECT_TYPES.register("example", () -> new AbilityEffectType<>(ExampleEffect::new));
+	public static final RegistryObject<EffectType<?>> EFFECT_TYPE_EXAMPLE = EFFECT_TYPES.register("example", () -> new EffectType<>(ExampleEffect::new));
 ```
 
 Make sure to add your DeferredRegister to the mod event bus (you probably already do this for BLOCKS and ITEMS registers)
@@ -43,5 +43,5 @@ Make sure to add your DeferredRegister to the mod event bus (you probably alread
     }
 ```
 
-Now you can put "examplemod:example" in a Gun definition .json and it will use your ExampleEffect.class. For more examples, check out the included AbilityEffects in the base mod: https://github.com/FlansMods/FlansModReloaded/tree/1.20/src/main/java/com/flansmod/common/abilities
+Now you can put "examplemod:example" in a Gun definition .json and it will use your ExampleEffect.class. For more examples, check out the included Effects in the base mod: https://github.com/FlansMods/FlansModReloaded/tree/1.20/src/main/java/com/flansmod/common/effects
 
